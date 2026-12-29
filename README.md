@@ -7,7 +7,7 @@
 **Distributionally Robust Multi-Agent Proximal Policy Optimization (DR-MAPPO)** — a deep actor-critic framework for training cooperative and competitive multi-agent teams against an $L_2$-bounded adversarial **Nature** under both discounted and infinite-horizon average-reward criteria.
 
 > **Report:** *Distributionally Robust Markov Games with Average Reward: From Theory to Applications* ([DR-MAPPO_Paper.pdf](DR-MAPPO_Paper.pdf))  
-> **Authors:** Aashutosh Aripirala, Bhavini Jeloka, Hongming Zhang, Satvik Agrawal (Georgia Tech CS 4644/7643)
+> **Authors:** Aashutosh A V, Bhavini Jeloka, Hongming Zhang, Satvik Agrawal (Georgia Tech CS 4644/7643)
 
 ---
 
