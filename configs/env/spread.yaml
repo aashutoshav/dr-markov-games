@@ -1,0 +1,17 @@
+# Selected with env=spread (the loader default); override with env.<key>=...
+# kwargs are forwarded to VMAS. Only existing keys can be overridden on the CLI.
+scenario: simple_spread      # VMAS scenario; robust/eval/replay currently require Simple Spread.
+max_steps: 100
+# Ordinary wind for train.py / avg_reward_train.py and their built-in evaluation.
+
+delta: 0.0                 # Finite nonnegative per-agent L2 force limit in physical force units; 0 disables wind.
+# Wind modes (each environment and agent gets its own independent random force):
+#   none:     no external force, regardless of delta.
+#   constant: uniform-disk sample, held for the episode; redraw when that environment resets.
+#   boundary: uniform-circle sample of magnitude delta, held for the episode; redraw on reset.
+#   noise:    fresh uniform-disk sample at every step.
+wind: none
+
+kwargs:
+  n_agents: 3                # Number of cooperating agents.
+  obs_agents: true           # Include other agents' relative positions in local observations.

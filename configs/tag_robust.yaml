@@ -1,0 +1,13 @@
+# Loaded by train_tag_robust.py alongside base.yaml and nature.yaml.
+# env.delta (defaulted to 0.3 by this entry point) is a fraction of each
+# agent's own force limit. env.wind must be none: Nature supplies the forces.
+# All three actors update once per shared rollout; no alternating phases.
+eval_seed: 10000
+nature_deterministic: false  # Evaluation only; training always samples Nature.
+# One multiplier for all five optimizers, advanced once per shared rollout.
+# name: constant | linear | warmup_cosine. Base rates remain algo.lr/nature.lr.
+lr_schedule:
+  name: constant
+  warmup_fraction: 0.1
+  start_factor: 0.1
+  end_factor: 0.1

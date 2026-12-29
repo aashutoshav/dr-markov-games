@@ -1,0 +1,14 @@
+# Selected with algo=mappo (the loader default); override with algo.<key>=...
+# train.py always constructs MAPPO; train_robust.py supports either algorithm file.
+gamma: 0.99                  
+gae_lambda: 0.9              
+lr: 5.0e-5                   
+adam_eps: 1.0e-6              
+max_grad_norm: 5.0           
+clip_coef: 0.2               
+epochs: 45                   
+minibatch_size: 4096         
+hidden: [256, 256]           
+value_norm: true             
+bootstrap_truncation: true   
+separate_networks: false     # train_tag.py only: an own actor and critic for every agent

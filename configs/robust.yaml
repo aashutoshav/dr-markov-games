@@ -1,0 +1,17 @@
+# Fixed file loaded by train_robust.py; override with robust.<key>=...
+delta_train: 0.5           
+curriculum_fraction: 0.3   # Fraction of actual training budget for linear 0 -> delta ramp; 0 = fixed delta.
+n_team: 1                 # Team actor rollout/update rounds per alternation cycle.
+n_adv: 2                  # Nature actor rounds per cycle; each round collects a fresh rollout.
+# The team critic updates in both phases. n_team/n_adv count rollouts, not PPO
+team_init_checkpoint: null   # null = fresh team; otherwise restore team, Adam, ValueNorm and average statistics.
+nature_init_checkpoint: null # null = fresh Nature; otherwise restore Nature + Adam from robust/BR/standalone Nature.
+
+eval_every: 10            
+eval_len: 500             
+eval_seed: 10000          
+eval_delta: null          # null uses final delta_train, even during the curriculum.
+team_deterministic: true  
+nature_deterministic: false 
+random_mode: disk         
+fixed_direction: [1.0, 0.0] 

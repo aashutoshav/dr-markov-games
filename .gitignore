@@ -1,0 +1,31 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+runs/
+wandb/
+*.pt
+!/checkpoints/**/*.pt
+*.log
+/CS_7643_Milestone/
+## SLURM
+
+scripts/*.sbatch
+# Simple Tag local outputs (keep out of git / LFS)
+checkpoints/tag/
+results/tag_step3/eval_grid/
+results/tag_step3/crossplay/
+/CS_7643_Milestone-2/
+
+# Local balance experiments are not published.
+/balance/
+
+# Local experiment orchestration and result processing scripts.
+/scripts/compare_tag_lr.py
+/scripts/eval_tag_lr_pool.py
+/scripts/summarize_tag_nature.py
+/scripts/export_tag_results.py
+/tests/test_tag_lr_pool.py
+
+# Local learning-rate screening results.
+/results/tag_step4/lr_screening/

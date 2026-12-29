@@ -1,0 +1,76 @@
+seed: 2
+device: cuda
+run:
+  total_frames: 20000000
+  num_envs: 1000
+  rollout_len: 100
+  eval_every: 5
+  eval_envs: 200
+  log_dir: runs
+  name: avg_reward_mappo_linear_s2
+algo:
+  lr: 5.0e-05
+  adam_eps: 1.0e-06
+  max_grad_norm: 5.0
+  clip_coef: 0.2
+  epochs: 45
+  minibatch_size: 4096
+  hidden:
+  - 256
+  - 256
+  value_norm: false
+  gae_lambda: 0.9
+  average_reward_alpha: 0.1
+  value_constraint_nu: 0.1
+  name: avg_reward_mappo
+env:
+  scenario: simple_tag
+  max_steps: 100
+  delta: 0.3
+  wind: none
+  kwargs:
+    num_good_agents: 2
+    num_adversaries: 2
+    num_landmarks: 2
+  name: tag
+nature:
+  hidden:
+  - 128
+  - 128
+  lr: 2.0e-05
+  adam_eps: 1.0e-06
+  clip_coef: 0.2
+  epochs: 45
+  minibatch_size: 4096
+  max_grad_norm: 5.0
+  mean_penalty_coef: 1.0
+  entropy_coef: 0.0
+tag_robust:
+  eval_seed: 10000
+  nature_deterministic: false
+  lr_schedule:
+    name: linear
+    warmup_fraction: 0.0
+    start_factor: 0.1
+    end_factor: 0.1
+budget:
+  requested_frames: 20000000
+  actual_train_frames: 20000000
+  discarded_frames: 0
+  frames_per_batch: 100000
+  frame_unit: environment_transitions
+  eval_budget_separate: true
+objective:
+  target: good
+  nature_reward: -good_reward
+  schedule: joint
+  state_order:
+  - adversary
+  - good
+  force_units: fraction_of_agent_u_max
+initialization_sha256:
+  adversary_actor: 416b578966813ec27fa4613bfc6180fe88c464b9e864fb01b1f3ccc87fe1eeed
+  adversary_critic: fa4ee77cb229eadfc7611b321d8a0a6c1870decc4ee31bebf531486314b38736
+  good_actor: 1236df98e33c89a6afa9591d169282be097ae61829c741d82827825b236d91c4
+  good_critic: d7a59727171e17229a3aec33d8d864f77cac36ecfd42e8458b7089d0a64fc36e
+  nature_actor: 9ddafb96a1733b78904d5bc34d701be291d617207336c9247eba7eaed7dc4822

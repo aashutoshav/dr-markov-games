@@ -1,0 +1,32 @@
+seed: 0
+device: cuda
+run:
+  total_frames: 15000000
+  num_envs: 1200
+  rollout_len: 100
+  eval_every: 2
+  eval_envs: 200
+  log_dir: runs
+  name: mappo_e1200_mb8192_s0_15m
+algo:
+  gamma: 0.99
+  gae_lambda: 0.9
+  lr: 5.0e-05
+  adam_eps: 1.0e-06
+  max_grad_norm: 5.0
+  clip_coef: 0.2
+  epochs: 45
+  minibatch_size: 8192
+  hidden:
+  - 256
+  - 256
+  value_norm: true
+  bootstrap_truncation: true
+  name: mappo
+env:
+  scenario: simple_spread
+  max_steps: 100
+  kwargs:
+    n_agents: 3
+    obs_agents: true
+  name: spread

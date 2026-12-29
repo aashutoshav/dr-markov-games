@@ -1,0 +1,23 @@
+{
+  "prey_count": 10,
+  "predator_count": 10,
+  "nature_count": 10,
+  "episodes_per_seed": 128,
+  "eval_seeds": [
+    40000,
+    40001
+  ],
+  "paired_initial_layouts": true,
+  "paired_nature_noise": true,
+  "team_actions": "deterministic",
+  "nature_actions": "sampled",
+  "training_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "total_eval_frames": 28160000,
+  "limitations": "finite saved bank, not newly trained best responses; seed variation is reported separately"
+}

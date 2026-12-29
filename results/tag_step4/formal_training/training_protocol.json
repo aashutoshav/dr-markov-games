@@ -1,0 +1,188 @@
+{
+  "algorithms": [
+    "mappo",
+    "avg_reward_mappo"
+  ],
+  "training_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "trials": [
+    {
+      "name": "mappo_linear_s0",
+      "algo": "mappo",
+      "schedule": "linear",
+      "seed": 0,
+      "status": "complete",
+      "budget": {
+        "requested_frames": 20000000,
+        "actual_train_frames": 20000000,
+        "discarded_frames": 0,
+        "frames_per_batch": 100000,
+        "frame_unit": "environment_transitions",
+        "eval_budget_separate": true
+      }
+    },
+    {
+      "name": "avg_reward_mappo_linear_s0",
+      "algo": "avg_reward_mappo",
+      "schedule": "linear",
+      "seed": 0,
+      "status": "complete",
+      "budget": {
+        "requested_frames": 20000000,
+        "actual_train_frames": 20000000,
+        "discarded_frames": 0,
+        "frames_per_batch": 100000,
+        "frame_unit": "environment_transitions",
+        "eval_budget_separate": true
+      }
+    },
+    {
+      "name": "mappo_linear_s1",
+      "algo": "mappo",
+      "schedule": "linear",
+      "seed": 1,
+      "status": "complete",
+      "budget": {
+        "requested_frames": 20000000,
+        "actual_train_frames": 20000000,
+        "discarded_frames": 0,
+        "frames_per_batch": 100000,
+        "frame_unit": "environment_transitions",
+        "eval_budget_separate": true
+      }
+    },
+    {
+      "name": "avg_reward_mappo_linear_s1",
+      "algo": "avg_reward_mappo",
+      "schedule": "linear",
+      "seed": 1,
+      "status": "complete",
+      "budget": {
+        "requested_frames": 20000000,
+        "actual_train_frames": 20000000,
+        "discarded_frames": 0,
+        "frames_per_batch": 100000,
+        "frame_unit": "environment_transitions",
+        "eval_budget_separate": true
+      }
+    },
+    {
+      "name": "mappo_linear_s2",
+      "algo": "mappo",
+      "schedule": "linear",
+      "seed": 2,
+      "status": "complete",
+      "budget": {
+        "requested_frames": 20000000,
+        "actual_train_frames": 20000000,
+        "discarded_frames": 0,
+        "frames_per_batch": 100000,
+        "frame_unit": "environment_transitions",
+        "eval_budget_separate": true
+      }
+    },
+    {
+      "name": "avg_reward_mappo_linear_s2",
+      "algo": "avg_reward_mappo",
+      "schedule": "linear",
+      "seed": 2,
+      "status": "complete",
+      "budget": {
+        "requested_frames": 20000000,
+        "actual_train_frames": 20000000,
+        "discarded_frames": 0,
+        "frames_per_batch": 100000,
+        "frame_unit": "environment_transitions",
+        "eval_budget_separate": true
+      }
+    },
+    {
+      "name": "mappo_linear_s3",
+      "algo": "mappo",
+      "schedule": "linear",
+      "seed": 3,
+      "status": "complete",
+      "budget": {
+        "requested_frames": 20000000,
+        "actual_train_frames": 20000000,
+        "discarded_frames": 0,
+        "frames_per_batch": 100000,
+        "frame_unit": "environment_transitions",
+        "eval_budget_separate": true
+      }
+    },
+    {
+      "name": "avg_reward_mappo_linear_s3",
+      "algo": "avg_reward_mappo",
+      "schedule": "linear",
+      "seed": 3,
+      "status": "complete",
+      "budget": {
+        "requested_frames": 20000000,
+        "actual_train_frames": 20000000,
+        "discarded_frames": 0,
+        "frames_per_batch": 100000,
+        "frame_unit": "environment_transitions",
+        "eval_budget_separate": true
+      }
+    },
+    {
+      "name": "mappo_linear_s4",
+      "algo": "mappo",
+      "schedule": "linear",
+      "seed": 4,
+      "status": "complete",
+      "budget": {
+        "requested_frames": 20000000,
+        "actual_train_frames": 20000000,
+        "discarded_frames": 0,
+        "frames_per_batch": 100000,
+        "frame_unit": "environment_transitions",
+        "eval_budget_separate": true
+      }
+    },
+    {
+      "name": "avg_reward_mappo_linear_s4",
+      "algo": "avg_reward_mappo",
+      "schedule": "linear",
+      "seed": 4,
+      "status": "complete",
+      "budget": {
+        "requested_frames": 20000000,
+        "actual_train_frames": 20000000,
+        "discarded_frames": 0,
+        "frames_per_batch": 100000,
+        "frame_unit": "environment_transitions",
+        "eval_budget_separate": true
+      }
+    }
+  ],
+  "source_sha256": {
+    "train_tag_robust.py": "7b526a437e701834a0c92c7fd04ad170d6a92a17a760aa7e6721631341d7f369",
+    "train_tag.py": "dedae9919c69e31c5e61b53f93d2e7a3bdf44d7130c74eec9826f0c15ff3f63c",
+    "scripts/compare_tag_lr.py": "90265b40ce6f594bb6e0bf0eb73ec1f65586b7f4fca8865ac9313987230befd9",
+    "scripts/eval_tag_lr_pool.py": "5f6784d7ec8a6d7ac1cf722add3294236aef5834ee62f82273a0ebe32257ef3b",
+    "algos/mappo.py": "033fd4ffd168e9726e9148dc7078aed14f04b94643d56ca1670595cc6a9fba48",
+    "algos/avg_reward_mappo.py": "8a932190c52d038a682a39fe86fb476956ec00d57d13f7cf84fb092dba13b44c",
+    "algos/nature.py": "6b0ba97cb9bf24fce7371f220b76aa2ae68cac877d7354fcd380fc88ec32bd62",
+    "envs/tag_env.py": "ee26fc4424bd0af7bb6c7bed110e037a90181c2e443e6b35053021d43dbe776b",
+    "envs/perturbed_tag.py": "74c031c2a7218819097e645fb7fbfc54b6ceabbcbac659489571acbb4a1ec4ca",
+    "envs/disturbances.py": "9ccee122f028f81df2dd564e2da61b560084ba3a8452a5ebab99d15627dd1c7f",
+    "utils/tag.py": "2523b26f5ec029d41097da09ec0ba08e6b488c1b27546419aa2495165083e5b1",
+    "utils/config.py": "57af57bb45496662e80b4caf463133534d195f3083161a29f386c4559acf1350",
+    "utils/logger.py": "0ba5c8c4b503c26dee8c776d33b705a4e821c773074fed927c776ff4481d2a22",
+    "utils/robust_training.py": "7a874352a2ab5b34149ce38a13ed3ff4e7f01be4248deaf9449eae7246c236cf",
+    "configs/base.yaml": "9412737b037baaf497230bfd41971d4360f0f030af70edd41551956252db6c20",
+    "configs/tag_robust.yaml": "0deacc7c66ebf71a1930627a66a6f460c96b5e868085ddd83e5c6a9b12ab90a8",
+    "configs/nature.yaml": "56adae115b0ba773039db4ffb83edc697cb2b5636770151b04d849754774321c",
+    "configs/env/tag.yaml": "dbc92b2dfd5b8c89854e8ae978b2c5ee929d8dbcad5cc4f79747cc6f757a25f0",
+    "configs/algo/mappo.yaml": "4731083944e1a74f1c1c324155c90e67901bd42fbb16e2afafbbd658b2a7aad9",
+    "configs/algo/avg_reward_mappo.yaml": "bbcfe87f47893fccd1592e9d71bf27268db02e0eca52eadbc052d53ab53a78e1",
+    "uv.lock": "f30bc54e0830fe61fda90e370cbf1c270db1afabca040a1ff52219501fbf4a76"
+  }
+}

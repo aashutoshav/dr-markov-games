@@ -1,0 +1,13 @@
+# Fixed file loaded by eval_best_response.py; override with best_response.<key>=...
+# Full guide and examples: eval_best_response.py module docstring.
+team_checkpoint: null     # Required saved team path; frozen, with saved learner type/settings.
+total_frames: 3_000_000   
+delta_test: 0.3           # Fixed per-agent L2 force limit throughout training/validation/test.
+validation_seed: 20000    
+validation_len: 500       
+eval_seed: 10000          
+eval_len: 500            
+team_deterministic: true  # Mean vs sampled team actions in BR training, validation and test.
+nature_deterministic: false # Validation/test only: false samples Nature; true projects its mean.
+random_mode: disk         # Test random-force baseline: disk or circle, resampled per agent/step.
+fixed_direction: [1.0, 0.0] # Test wind normalized and scaled to delta_test; held across resets.

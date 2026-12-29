@@ -1,0 +1,69 @@
+{
+  "adversary_checkpoint": "runs\\tag_nature_linear_20m_20261124\\training\\avg_reward_mappo_linear_s2\\checkpoints\\final.pt",
+  "good_checkpoint": "runs\\tag_nature_linear_20m_20261124\\training\\avg_reward_mappo_linear_s2\\checkpoints\\final.pt",
+  "mode": "constant",
+  "delta": 0.3,
+  "seed": 10000,
+  "episode_catches": [
+    4.0,
+    3.0
+  ],
+  "nature_checkpoint": null,
+  "team_actions": "deterministic",
+  "nature_actions": null,
+  "nature_seed": null,
+  "initial_layouts": [
+    {
+      "landmark 0": [
+        -0.11202502250671387,
+        -0.4117209017276764
+      ],
+      "landmark 1": [
+        -0.20230507850646973,
+        0.19509124755859375
+      ],
+      "adversary_0": [
+        -0.9942388534545898,
+        0.7756754159927368
+      ],
+      "adversary_1": [
+        0.9974029064178467,
+        0.43665194511413574
+      ],
+      "agent_0": [
+        -0.7349501848220825,
+        0.7442280054092407
+      ],
+      "agent_1": [
+        0.3922617435455322,
+        -0.15151238441467285
+      ]
+    },
+    {
+      "landmark 0": [
+        -0.447992205619812,
+        0.6286835670471191
+      ],
+      "landmark 1": [
+        -0.8943107724189758,
+        0.8347768783569336
+      ],
+      "adversary_0": [
+        0.9519366025924683,
+        -0.31419289112091064
+      ],
+      "adversary_1": [
+        0.8218164443969727,
+        0.08655297756195068
+      ],
+      "agent_0": [
+        -0.6119118928909302,
+        -0.2547253370285034
+      ],
+      "agent_1": [
+        -0.39891695976257324,
+        0.22273659706115723
+      ]
+    }
+  ]
+}

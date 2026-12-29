@@ -1,0 +1,66 @@
+{
+  "source": "results/tag_step4/formal_training/learning_history.csv.gz",
+  "source_sha256": "b52e0da01c5b2159a48e51d5c989858043c9e05444cd16c54c87e577600a7e80",
+  "training_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "band": "sample standard deviation (ddof=1)",
+  "smoothing": "none",
+  "eval_points_per_seed": 40,
+  "entropy_points_per_seed": 200,
+  "replay_selection": "median Nature-pool catch count within each algorithm",
+  "replay_seed": 10000,
+  "episodes": 2,
+  "fps": 20,
+  "team_actions": "deterministic",
+  "nature_actions": "sampled",
+  "nature_source": "co-trained Nature from the same checkpoint",
+  "selected_models": [
+    {
+      "algo": "mappo",
+      "training_seed": 2,
+      "model_id": "step4_mappo_nature_s2",
+      "nature_pool_catches": 45.45709375,
+      "checkpoint_sha256": "a1d4b5529ac0dd37e7db5da945c9cd5d8590b2b113cec7a4c831734cbd562b96",
+      "episode_catches": {
+        "none": [
+          2.0,
+          8.0
+        ],
+        "constant": [
+          3.0,
+          8.0
+        ],
+        "nature": [
+          19.0,
+          24.0
+        ]
+      }
+    },
+    {
+      "algo": "avg_reward_mappo",
+      "training_seed": 2,
+      "model_id": "step4_avg_reward_mappo_nature_s2",
+      "nature_pool_catches": 50.563734375,
+      "checkpoint_sha256": "b88206fdf65576e4afd64eda8a3241002e4bc1b5ef613e794c77fbc06823ce36",
+      "episode_catches": {
+        "none": [
+          7.0,
+          6.0
+        ],
+        "constant": [
+          4.0,
+          3.0
+        ],
+        "nature": [
+          15.0,
+          12.0
+        ]
+      }
+    }
+  ]
+}

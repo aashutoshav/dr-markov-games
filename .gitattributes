@@ -1,0 +1,2 @@
+# Keep published result bytes identical to data_manifest.json on every platform.
+/results/tag_step4/** -text whitespace=cr-at-eol

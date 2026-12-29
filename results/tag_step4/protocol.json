@@ -1,0 +1,38 @@
+{
+  "prey_count": 50,
+  "predator_count": 50,
+  "nature_count": 10,
+  "base_winds": [
+    "zero",
+    "constant",
+    "boundary",
+    "noise"
+  ],
+  "delta": 0.3,
+  "horizon": 100,
+  "episodes_per_seed": 128,
+  "eval_seeds": [
+    50000,
+    50001
+  ],
+  "predator_batch": 5,
+  "device": "cuda",
+  "team_actions": "deterministic",
+  "nature_actions": "sampled",
+  "paired_layouts": true,
+  "paired_disturbance_streams": true,
+  "software": {
+    "python": "3.12.11",
+    "torch": "2.14.1+cu130",
+    "vmas": "1.5.2",
+    "numpy": "2.5.4"
+  },
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "conditions": 35000,
+  "total_episodes": 8960000,
+  "limits": [
+    "Step3 fixed LR vs Step4 linear LR",
+    "Step3 19.92M frames vs Step4 20M",
+    "finite saved attack/opponent bank, not independent best responses"
+  ]
+}

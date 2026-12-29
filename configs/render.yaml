@@ -1,0 +1,17 @@
+# Fixed file loaded by render_policy.py; override with render.<key>=...
+# Full guide and examples: render_policy.py module docstring.
+team_checkpoint: null     # Required saved team path; type/settings restored automatically.
+nature_checkpoint: null   # nature mode: null uses embedded Nature; else robust/BR/standalone path.
+mode: zero                # zero / fixed / random / nature.
+delta: 0.5                
+seed: 10000               
+episodes: 3               # Number of complete episodes to replay.
+fps: 20                   
+team_deterministic: true  
+nature_deterministic: false 
+random_mode: disk         
+fixed_direction: [1.0, 0.0] 
+show_window: true         
+save_gif: false           
+show_forces: true         
+force_scale: 0.5          

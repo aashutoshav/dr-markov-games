@@ -1,0 +1,11 @@
+# Fixed file loaded by train_robust.py, train_tag_robust.py and eval_best_response.py.
+# Override with nature.<key>=...; nature=... is not a file selector.
+hidden: [128, 128]      
+lr: 2.0e-5             
+adam_eps: 1.0e-6       
+clip_coef: 0.2         
+epochs: 45             
+minibatch_size: 8192    
+max_grad_norm: 5.0     
+mean_penalty_coef: 1.0 # Weight of mean(relu(norm(mu_i) - delta)^2); no direct std penalty.
+entropy_coef: 0.0      # Entropy bonus coefficient; positive values favor exploration.

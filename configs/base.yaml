@@ -1,0 +1,14 @@
+# Always loaded by every entry point. Override with seed=..., device=..., run.*=...
+seed: 0                    
+device: cuda               
+
+run:
+  total_frames: 15_000_000  
+  num_envs: 1200            
+  rollout_len: 100          
+  eval_every: 2             
+  eval_envs: 200            
+  log_dir: runs             
+  name: null                
+# train_robust.py uses robust.eval_every, not run.eval_every.
+# eval_best_response.py uses best_response.total_frames, not run.total_frames.

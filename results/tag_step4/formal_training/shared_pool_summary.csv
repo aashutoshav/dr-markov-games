@@ -1,0 +1,11 @@
+name,algo,schedule,seed,zero_mean_catches,nature_bank_mean_catches,worst_condition_catches,worst_10pct_conditions_catches,attacked_conditions,evaluation_episodes
+mappo_linear_s0,mappo,linear,0,8.81796875,20.062265625,76.02734375,55.521484375,100,28160
+avg_reward_mappo_linear_s0,avg_reward_mappo,linear,0,59.991796875,63.5946484375,123.5546875,118.99609375,100,28160
+mappo_linear_s1,mappo,linear,1,51.133203125,53.6954296875,120.34765625,116.810546875,100,28160
+avg_reward_mappo_linear_s1,avg_reward_mappo,linear,1,8.048046875,18.6153515625,71.28125,48.295703125,100,28160
+mappo_linear_s2,mappo,linear,2,46.271484375,46.990859375,113.05078125,109.06015625,100,28160
+avg_reward_mappo_linear_s2,avg_reward_mappo,linear,2,46.058203125,49.1525,119.58203125,117.555859375,100,28160
+mappo_linear_s3,mappo,linear,3,52.891015625,55.4672265625,122.1171875,118.720703125,100,28160
+avg_reward_mappo_linear_s3,avg_reward_mappo,linear,3,9.2875,18.32328125,52.72265625,43.636328125,100,28160
+mappo_linear_s4,mappo,linear,4,11.1609375,24.0169140625,91.828125,69.47265625,100,28160
+avg_reward_mappo_linear_s4,avg_reward_mappo,linear,4,68.4609375,68.915390625,128.625,124.939453125,100,28160

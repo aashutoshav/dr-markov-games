@@ -1,0 +1,72 @@
+seed: 0
+device: cuda
+run:
+  total_frames: 15000000
+  num_envs: 1200
+  rollout_len: 100
+  eval_every: 2
+  eval_envs: 200
+  log_dir: runs
+  name: robust_mappo_d05_mean_t1n1_ne60_lr5e-5_stage3
+algo:
+  gamma: 0.99
+  gae_lambda: 0.9
+  lr: 5.0e-05
+  adam_eps: 1.0e-06
+  max_grad_norm: 5.0
+  clip_coef: 0.2
+  epochs: 45
+  minibatch_size: 8192
+  hidden:
+  - 256
+  - 256
+  value_norm: true
+  bootstrap_truncation: true
+  name: mappo
+env:
+  scenario: simple_spread
+  max_steps: 100
+  kwargs:
+    n_agents: 3
+    obs_agents: true
+  name: spread
+nature:
+  hidden:
+  - 128
+  - 128
+  lr: 5.0e-05
+  adam_eps: 1.0e-06
+  clip_coef: 0.2
+  epochs: 60
+  minibatch_size: 8192
+  max_grad_norm: 5.0
+  penalty_type: mean
+  mean_penalty_coef: 1.0
+  entropy_coef: 0.0
+robust:
+  delta_train: 0.5
+  curriculum_fraction: 0
+  n_team: 1
+  n_adv: 1
+  team_init_checkpoint: runs/robust_mappo_d05_mean_t1n1_ne60_lr5e-5_stage2/checkpoints/final.pt
+  nature_init_checkpoint: runs/robust_mappo_d05_mean_t1n1_ne60_lr5e-5_stage2/checkpoints/final.pt
+  eval_every: 10
+  eval_len: 500
+  eval_seed: 10000
+  eval_delta: null
+  team_deterministic: true
+  nature_deterministic: false
+  random_mode: disk
+  fixed_direction:
+  - 1.0
+  - 0.0
+budget:
+  requested_frames: 15000000
+  actual_train_frames: 15000000
+  discarded_frames: 0
+  frames_per_batch: 120000
+  eval_frames_per_round: 400000
+  planned_eval_frames: 5200000
+  frame_unit: environment_transitions
+  eval_budget_separate: true
+task: episodic_simple_spread

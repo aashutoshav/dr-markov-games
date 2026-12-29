@@ -1,0 +1,16 @@
+# Fixed file loaded by eval.py; override with eval.<key>=...
+# Full guide and examples: eval.py module docstring.
+team_checkpoint: null     # Required saved team path; learner type/settings are restored automatically.
+nature_checkpoint: null   # null uses embedded Nature; otherwise robust/BR/standalone Nature path.
+modes: null               # Auto: zero/fixed/random + nature if available; zero is always included.
+# Explicit modes may also include constant / boundary (independent per-agent episode winds).
+# constant: uniform disk; boundary: uniform circle of magnitude delta.
+# Both hold their force until that environment resets, then redraw only for that environment.
+# fixed is one shared direction across resets; random resamples every step.
+deltas: [0.3]             # Independently evaluate each radius, e.g. [0.0, 0.3, 0.5, 1.0].
+seeds: [10000, 10001, 10002] 
+eval_len: 500             
+team_deterministic: true  
+nature_deterministic: false 
+random_mode: disk        
+fixed_direction: [1.0, 0.0]

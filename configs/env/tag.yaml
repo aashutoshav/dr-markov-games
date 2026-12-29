@@ -1,0 +1,16 @@
+# Selected with env=tag (train_tag.py / eval_tag.py / render_tag.py default).
+# VMAS Simple Tag, 2 adversaries (predators) vs 2 good agents (prey), self-play.
+scenario: simple_tag
+max_steps: 100
+# Ordinary wind for train_tag.py and its built-in evaluation. Applied to all 4 agents.
+# delta is a FRACTION of each agent's own force limit u_max_i = u_range * u_multiplier_i
+# (adversaries 3, prey 4), so delta=0.3 -> 0.9 force units on predators, 1.2 on prey.
+delta: 0.0
+# Wind modes (same as env/spread.yaml; independent per environment and agent):
+#   none | constant (disk, held per episode) | boundary (circle, held per episode) | noise (disk, per step)
+wind: none
+
+kwargs:
+  num_good_agents: 2
+  num_adversaries: 2
+  num_landmarks: 2

@@ -1,0 +1,24 @@
+# Select explicitly with algo=avg_reward_mappo; override with algo.<key>=...
+# For avg_reward_train.py or train_robust.py. No discount gamma: differential TD
+# subtracts estimated average reward, and episode resets count as transitions.
+lr: 5.0e-5
+adam_eps: 1.0e-6
+max_grad_norm: 5.0
+clip_coef: 0.2
+epochs: 45
+minibatch_size: 4096
+hidden: [256, 256]           # Hidden layer widths for actor and centralized critic.
+value_norm: false
+gae_lambda: 0.9
+average_reward_alpha: 0.1    # EMA weight for batch mean reward and batch mean value.
+value_constraint_nu: 0.1     # Subtract nu * EMA(value) from critic targets (APO constraint).
+separate_networks: false     # train_tag.py only: an own actor and critic for every agent
+
+# Optional per-team overrides used by avg_reward_tag_train.py.
+# Unspecified values inherit the shared settings above.
+good:
+  lr: 5.0e-5
+  hidden: [256, 256]
+adversary:
+  lr: 5.0e-5
+  hidden: [256, 256]

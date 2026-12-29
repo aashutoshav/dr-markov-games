@@ -1,0 +1,11 @@
+algo,schedule,metric,n_seeds,mean,seed_std
+mappo,linear,zero/catches,5,5.796999835968018,1.0637820929674182
+mappo,linear,nature/catches,5,14.463999366760254,3.264977559122113
+mappo,linear,zero/good_return,5,-28.984999465942384,5.318910852458679
+mappo,linear,nature/good_return,5,-72.3199966430664,16.324887339508567
+mappo,linear,wall_seconds,5,7391.07274648,179.8881421047695
+avg_reward_mappo,linear,zero/catches,5,7.1759998321533205,1.8052403000308523
+avg_reward_mappo,linear,nature/catches,5,22.278999519348144,8.874192235132199
+avg_reward_mappo,linear,zero/good_return,5,-35.880000305175784,9.026201805764774
+avg_reward_mappo,linear,nature/good_return,5,-111.39499969482422,44.370964057255435
+avg_reward_mappo,linear,wall_seconds,5,7315.882784740001,184.51844324241034

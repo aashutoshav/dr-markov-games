@@ -1,0 +1,169 @@
+{
+  "files": [
+    {
+      "path": "algorithm_training_summary.csv",
+      "bytes": 7276,
+      "sha256": "af03fff416e73ec0f72ea5e88082a3ca9bee6eaa58edaa1fb733b679eb9eef98"
+    },
+    {
+      "path": "comparison_overview.csv",
+      "bytes": 2402,
+      "sha256": "8155000cac282c4956ee9dca99604f0381f44a73a7461134869dfcbe0e6a7772"
+    },
+    {
+      "path": "curves_eval_catches.png",
+      "bytes": 134289,
+      "sha256": "adb1c30457145b61a690fe460448efafa52005c2adca31a02687dbb9cf025b4e"
+    },
+    {
+      "path": "curves_predator_entropy.png",
+      "bytes": 101841,
+      "sha256": "0fe54c69e660b4e0491d118bc9db4fbacb4c16f11ab9227339189dfc5d31db91"
+    },
+    {
+      "path": "curves_prey_entropy.png",
+      "bytes": 107711,
+      "sha256": "91a8c7b14ccb61e072d64d8efc1ceae818d779f26d1095c1a4fd643c19ab4a5a"
+    },
+    {
+      "path": "evaluation_cells.csv.gz",
+      "bytes": 1539883,
+      "sha256": "dc3cb9d9cac331e8148930140d577afc66fa0af53a832e407f960a99b888518e"
+    },
+    {
+      "path": "formal_training/configs/avg_reward_mappo_linear_s0.yaml",
+      "bytes": 1780,
+      "sha256": "0dd9090308238ef7a73208da3350760357c5f64761a867e181bcc4b7efd30825"
+    },
+    {
+      "path": "formal_training/configs/avg_reward_mappo_linear_s1.yaml",
+      "bytes": 1780,
+      "sha256": "8faca515dc2038cb34a39562073defd0faf9afb2ee00ae3dd69bb7f1ad1115ab"
+    },
+    {
+      "path": "formal_training/configs/avg_reward_mappo_linear_s2.yaml",
+      "bytes": 1780,
+      "sha256": "c2f5f08d630599cfff0af4b792a96b76de55044385f42bc9b3f171f8b7256cf2"
+    },
+    {
+      "path": "formal_training/configs/avg_reward_mappo_linear_s3.yaml",
+      "bytes": 1780,
+      "sha256": "54b08903b7757fbfd4a359240346b056ef8cd3a023c6ab69d659faae2026ebca"
+    },
+    {
+      "path": "formal_training/configs/avg_reward_mappo_linear_s4.yaml",
+      "bytes": 1780,
+      "sha256": "ea07e66fb4b5fee245bb07f77acc5dc2c7a504a208c71aade9c9e1f951e21660"
+    },
+    {
+      "path": "formal_training/configs/mappo_linear_s0.yaml",
+      "bytes": 1745,
+      "sha256": "56f4ed8a22f72ad7dd0703e6559281cc6b9a155364facabf2eafd635dfef8370"
+    },
+    {
+      "path": "formal_training/configs/mappo_linear_s1.yaml",
+      "bytes": 1745,
+      "sha256": "68be7c733554f359e1423312d42b05c7f3e84d7e65343edeecc62f5633ef9287"
+    },
+    {
+      "path": "formal_training/configs/mappo_linear_s2.yaml",
+      "bytes": 1745,
+      "sha256": "cb7c43923bd453f595f92abe35f2f4d33e8c0585b8a5bc66ae97b2cfe0217885"
+    },
+    {
+      "path": "formal_training/configs/mappo_linear_s3.yaml",
+      "bytes": 1745,
+      "sha256": "670b1bcf2b93737d38aed0ecd2d1dcf8bf1659eac4c105401456b84095fc1cc1"
+    },
+    {
+      "path": "formal_training/configs/mappo_linear_s4.yaml",
+      "bytes": 1745,
+      "sha256": "748240a1b1ce2f0a5cd36825452127b7c6d5009aeafb62d230ff0a5aa6bc63c8"
+    },
+    {
+      "path": "formal_training/learning_history.csv.gz",
+      "bytes": 708868,
+      "sha256": "b52e0da01c5b2159a48e51d5c989858043c9e05444cd16c54c87e577600a7e80"
+    },
+    {
+      "path": "formal_training/run_summary.csv",
+      "bytes": 6199,
+      "sha256": "5fd97668405959e0ad268e3669507477e5a11c8e8c32895059d4537f37a06aca"
+    },
+    {
+      "path": "formal_training/schedule_summary.csv",
+      "bytes": 783,
+      "sha256": "e7f65e6ce4227657586e986690a562542a73b4f9e0c2c4c5079a0d8dcc5b50cb"
+    },
+    {
+      "path": "formal_training/shared_pool_evaluation.csv.gz",
+      "bytes": 41526,
+      "sha256": "f4958ce6ab795a56895b748aa584449cdb14b348775faaa0b348a3c2f2bf8bc8"
+    },
+    {
+      "path": "formal_training/shared_pool_protocol.json",
+      "bytes": 498,
+      "sha256": "103cc67009453b612bda40a48df7decf9f509e7b06fc2f5bc9d0bd266259a2a6"
+    },
+    {
+      "path": "formal_training/shared_pool_summary.csv",
+      "bytes": 1186,
+      "sha256": "ca746df755eb54129d3f49ba3ccbb97e2e190e5533b69a0e1d1d770c10f201d8"
+    },
+    {
+      "path": "formal_training/training_protocol.json",
+      "bytes": 6462,
+      "sha256": "82ad3a806c79865c8514e46f0308f36932c24155f80c4d2a5f0faf0e999bd3f2"
+    },
+    {
+      "path": "model_inventory.csv",
+      "bytes": 10471,
+      "sha256": "8b8bd94f4498379d45f8497fef786e2aba9e143a60589bc627ee66636bc43feb"
+    },
+    {
+      "path": "prey_predator_nature_matrix.csv",
+      "bytes": 33147,
+      "sha256": "bd18e3ed4765ec36bbb1b62a78d11ee521776df937d0bb75bc4fc03a3e3ab0e1"
+    },
+    {
+      "path": "prey_predator_zero_matrix.csv",
+      "bytes": 29223,
+      "sha256": "b97441dcebad56ee9d03b7c49fc7a7e36784907bb6afb8238587fa48dcd194a1"
+    },
+    {
+      "path": "prey_scores.csv",
+      "bytes": 9497,
+      "sha256": "4d8ca05ce4fde1c1be8c76b5cf9cccdc8f20075fd692ba928d49f87cbbcd7e04"
+    },
+    {
+      "path": "protocol.json",
+      "bytes": 854,
+      "sha256": "f30d2fa8222f2b239e7d62ca47f1cf3139427bcb021fab9236a4ffe207d4d017"
+    },
+    {
+      "path": "result_audit.json",
+      "bytes": 132,
+      "sha256": "42083f0ed61df710a65e3b3b41182889e642dec83a62fc27ea77e0419eec1bc7"
+    },
+    {
+      "path": "RESULTS.md",
+      "bytes": 6941,
+      "sha256": "e582698171b964be0ef36f0424fe2a21175e56672aaa8fbbb5b2a1917c9b8d6e"
+    },
+    {
+      "path": "training_audit.csv",
+      "bytes": 5282,
+      "sha256": "9c16b3bb4b8baec30ee869820c32a93280c6dae89898bac83855ba82320f5bfa"
+    },
+    {
+      "path": "training_group_matchups.csv",
+      "bytes": 15152,
+      "sha256": "09e499d6780277a58d9071051d16a521bce47d7f8ca02e2deeae9c73577359dd"
+    }
+  ],
+  "total_bytes": 2787248,
+  "joint_rows": 70000,
+  "training_trials": 10,
+  "weights_included": false,
+  "local_balance_included": false
+}
